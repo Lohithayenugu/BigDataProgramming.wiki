@@ -7,16 +7,16 @@
 Two input files are passed separately and retrieved using command " hadoop jar /home/cloudera/bdp/MatrixMultiplication/MatrixMultiplication.jar/ MatrixMultiplication /ICP3/ip/* /ICP3/op/"
 
 **Mapper Code**
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/7.PNG?raw=true)
 
 **Reducer Code**
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/8.PNG?raw=true)
 
 **Input**
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/9.PNG?raw=true)
 
 **Output**
-![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
+![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/10.PNG?raw=true)
 
 **Configurations:**
 1. create the project and adding the hadoop libraries to the project using the following steps:
