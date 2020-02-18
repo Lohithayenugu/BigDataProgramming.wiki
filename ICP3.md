@@ -16,3 +16,10 @@ Two input files are passed separately and retrieved using command " hadoop jar /
 
 **Output**
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/5.PNG?raw=true)
+
+**Configurations:**
+1. create the project and adding the hadoop libraries to the project using the following steps:
+    * Right-click on WordCount project and select "Properties". Click on "Java Build Path"
+    * click on Add External Jars, then, File System > usr > lib > hadoop. Select all jars.
+2. export the project as a jar file using the following steps:
+    * RightClick on projectName>Export>java>jar file>browse>finish
