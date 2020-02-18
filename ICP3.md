@@ -12,10 +12,10 @@ Two input files are passed separately and retrieved using command " hadoop jar /
 **Reducer Code**
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/8.PNG?raw=true)
 
-**Input**
+**Input**<br>
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/9.PNG?raw=true)
 
-**Output**
+**Output**<br>
 ![](https://github.com/mandaaparna/Big-Data-Programming/blob/master/ICP/ICP3/10.PNG?raw=true)
 
 **Configurations:**
