@@ -58,9 +58,3 @@ Use the datasets provided to you in class and create a KEYSPACE with the name â€
 
 4. open another cmd, navigate to cassandra bin folder and run "cqlsh". Create a keyspace "test" and execute the queries in CQL.
 
-**References:**
-
-1. https://wiki.apache.org/cassandra/
-
-2. https://tutorialspoint.com/
-
