@@ -36,7 +36,7 @@ When D visits B's profile, we can quickly look up (B D) and see that they have t
 **Problem Statement 1:** Find out what are the top 5 categories with maximum number of videos uploaded. <br>
 **Mapper:**
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Youtube/1.png)
-**Reducer:**
+**Reducer:** <br>
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Youtube/2.png) 
 **Input/Output:**
  ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Youtube/3.png)
