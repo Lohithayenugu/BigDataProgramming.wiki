@@ -100,10 +100,10 @@ c. Record the time execution for the queries. <br>
 **Create Solr Collection:**
  
 
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/12.PNG)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/12.png)
 
 **Load Dataset:**
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/13.PNG)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/13.png)
 **Queries:** <br>
 1.<br>
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/2.PNG)
@@ -111,18 +111,18 @@ c. Record the time execution for the queries. <br>
 2.<br>
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/3.PNG)
 3.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/4.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/4.PNG)
 4.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/5.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/5.PNG)
 5.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/6.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/6.PNG)
 6.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/7.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/7.PNG)
 7.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/8.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/8.PNG)
 8.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/9.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/9.PNG)
 9.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/10.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/10.PNG)
 10.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/11.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/11.PNG)
