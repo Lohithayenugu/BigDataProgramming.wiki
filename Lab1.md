@@ -47,7 +47,7 @@ When D visits B's profile, we can quickly look up (B D) and see that they have t
 
  
  
-**Problem Statement 2:** Find the top 10 rated videos on youtube.
+**Problem Statement 2:** Find the top 10 rated videos on youtube. <br>
 **Mapper:**
  
 **Reducer:**
@@ -58,7 +58,7 @@ When D visits B's profile, we can quickly look up (B D) and see that they have t
  
  
 
-**3. **Consider one of the following use cases,
+3. Consider one of the following use cases,
 A. Zomato Restaurants Data https://www.kaggle.com/shrutimehta/zomato-restaurants-data
 
 **HIVE USECASE** <br>
@@ -76,69 +76,15 @@ c. Perform 10 intuitive questions in Dataset <br>
 
 
 **Queries:** <br>
-1.
- 
-
-2.
- 
-
-
-
-
-
-
-
-
-3.
- 
-
-
-
-
-
-
-
-
-
-
-4.
- 
-
-
-
-
-
-
-
-
-
-5.
- 
-
-
-
-
-
-
-
-
-
-6.
- 
-7.
- 
-8.
- 
-9.
- 
-
-
-
-
-
-
-
-
+1.<br>
+2.<br>
+3.<br>
+4.<br>
+5.<br>
+6.<br>
+7.<br>
+8.<br>
+9.<br>
 10.
  
 
