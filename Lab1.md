@@ -35,6 +35,7 @@ When D visits B's profile, we can quickly look up (B D) and see that they have t
 **2. Use Case:** Implement MapReduce algorithm to perform analysis on Youtube dataset. Using dataset perform some Analysis and draw out some insights like what are the top 10 rated videos on YouTube, who uploaded the most number of videos. <br>
 **Problem Statement 1:** Find out what are the top 5 categories with maximum number of videos uploaded. <br>
 **Mapper:**
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Youtube/1.png)
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/youtube/1.png)
 **Reducer:**
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/youtube/2.png) 
