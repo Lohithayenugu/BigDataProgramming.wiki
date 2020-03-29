@@ -100,13 +100,13 @@ c. Record the time execution for the queries. <br>
 **Create Solr Collection:**
  
 
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/12.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/12.PNG)
 
 **Load Dataset:**
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/13.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/13.PNG)
 **Queries:** <br>
 1.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/1.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/1.PNG)
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/2.png)
 2.<br>
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/3.png)
