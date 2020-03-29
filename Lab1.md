@@ -106,10 +106,10 @@ c. Record the time execution for the queries. <br>
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/13.PNG)
 **Queries:** <br>
 1.<br>
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/2.PNG)
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/1.PNG)
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/2.png)
 2.<br>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/3.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/3.PNG)
 3.<br>
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Lab1/Solr/4.png)
 4.<br>
