@@ -25,12 +25,12 @@ Vidyullatha Lakshmi Kaza- 8
 Extracted COVID-19 related Live Stream Tweets using Python, performed analysis on data using Map-Reduce and Hive in Increment-I.
 
 Python Code to extract live stream twitter data:
-
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/9.png)
  
 
 Collected Tweets:
  
-
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/10.png)
 
 
 
@@ -44,14 +44,15 @@ Collected Tweets:
 Map Reduce program to count the tweets by each user:
  
 
-
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/11.png)
 
 Starting HDFS namenode and datanodes:
- 
+ ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/12.png)
 Loading input data from local to HDFS:
- 
+ ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/13.png)
 Running MapReduce:
- 
+ ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/14.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/15.png)
 
  
 
@@ -60,21 +61,21 @@ Running MapReduce:
 
 
 HDFS File Structure:
- 
- 
+ ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/16.png)
+ ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/17.png)
 
 Output File:
  
 
-
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/18.png)
 
 
 Hive Queries:
 Create Tweets Table:
  
-
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/1.png)
 Load Twitter Data into Tweets table:
-¬¬ 
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/2.png)
 
 
 
@@ -86,7 +87,7 @@ Load Twitter Data into Tweets table:
 
 
 Query 1: Fetch top users with more number of tweets
- 
+ ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/3.png)
  
 
 
@@ -94,7 +95,7 @@ Query 1: Fetch top users with more number of tweets
 
 Query 2:  Retweet count
  
-
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/4.png)
 
 
 
@@ -109,7 +110,7 @@ Query 2:  Retweet count
 
 Query 3: Tweets per minute
  
-
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/5.png)
 
 
 
@@ -117,9 +118,9 @@ Query 3: Tweets per minute
 
 
 Query 4: Tweets on Layoffs
- 
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/6.png)
 Query 5: Tweets on USA
-  
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/7.png)
 
 Work Completed:
 •	Collected Data
