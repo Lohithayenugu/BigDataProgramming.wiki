@@ -1,11 +1,8 @@
-COVID-19 TWITTER ANALYSIS
-COURSE: BIG DATA PROGRAMMING
+# COVID-19 TWITTER ANALYSIS
+## COURSE: BIG DATA PROGRAMMING
 
 
-PROJECT INCREMENT-1
-
-
-
+### PROJECT INCREMENT-1
 
 
 
@@ -19,9 +16,12 @@ PROJECT INCREMENT-1
 
 
 
-Vidyullatha Lakshmi Kaza- 8
-     Aparna Manda- 11
-   Lohitha Yenugu- 19
+
+
+
+<br>Vidyullatha Lakshmi Kaza- 8 <br>
+     Aparna Manda- 11 <br>
+   Lohitha Yenugu- 19 <br>
 Extracted COVID-19 related Live Stream Tweets using Python, performed analysis on data using Map-Reduce and Hive in Increment-I.
 
 Python Code to extract live stream twitter data:
