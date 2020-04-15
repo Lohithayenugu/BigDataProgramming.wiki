@@ -73,9 +73,9 @@ Output File:
 Hive Queries:
 Create Tweets Table:
  
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/1.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/1.PNG)
 Load Twitter Data into Tweets table:
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/2.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/2.PNG)
 
 
 
@@ -87,7 +87,7 @@ Load Twitter Data into Tweets table:
 
 
 Query 1: Fetch top users with more number of tweets
- ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/3.png)
+ ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/3.PNG)
  
 
 
@@ -95,7 +95,7 @@ Query 1: Fetch top users with more number of tweets
 
 Query 2:  Retweet count
  
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/4.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/4.PNG)
 
 
 
@@ -110,7 +110,7 @@ Query 2:  Retweet count
 
 Query 3: Tweets per minute
  
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/5.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/5.PNG)
 
 
 
@@ -118,9 +118,9 @@ Query 3: Tweets per minute
 
 
 Query 4: Tweets on Layoffs
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/6.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/6.PNG)
 Query 5: Tweets on USA
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/7.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/7.PNG)
 
 Work Completed:
 •	Collected Data
