@@ -21,7 +21,7 @@
 
 <br>Vidyullatha Lakshmi Kaza- 8 <br>
      Aparna Manda- 11 <br>
-   Lohitha Yenugu- 19 <br>
+   Lohitha Yenugu- 19 <br> <br>
 Extracted COVID-19 related Live Stream Tweets using Python, performed analysis on data using Map-Reduce and Hive in Increment-I.
 
 Python Code to extract live stream twitter data:
