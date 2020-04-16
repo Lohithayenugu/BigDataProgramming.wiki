@@ -1,6 +1,6 @@
-**In class Programming:** 2
+**In-class Programming 2:**
 
-**Problem Statements:**
+**Problem:**
 
 1. **Merge-Sort Algorithm:** Create a Map-Reduce Program to perform Merge-Sort Algorithm in Spark.
 
