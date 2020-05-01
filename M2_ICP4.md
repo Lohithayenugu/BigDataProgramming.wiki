@@ -2,11 +2,13 @@
 
 **Problem:**
 
-1.Spark Streaming using Log File Generator: <br>
+**1.Spark Streaming using Log File Generator:** <br>
 Spark Streaming using log file generator. 
 
-2.Spark Streaming for TCP Socket: <br>
+**2.Spark Streaming for TCP Socket:** <br>
 Write a spark word count program of Spark Streaming received from a data server listening on a TCP socket.
+
+**Bonus:1.Spark Streaming for Character Frequency using TCP Socket:** <br>
 
 **Output:**
 
