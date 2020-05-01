@@ -22,7 +22,7 @@ quoted_text – text<br>
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/1.png)
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/2.png)
 ### Analysis of data/Implementation/Results:
-<h4>**Use Case 1:** Twitter data sentimental analysis using Map Reduce</h4>
+<h4><b>Use Case 1:</b> Twitter data sentimental analysis using Map Reduce</h4>
 Analyzed the sensitivity of tweets. Divided tweets into 3 categories- positive, negative, and neutral and displayed count for each category. 
 
 <h4>Data: Loaded input file to hdfs and displayed</h4>
@@ -76,7 +76,7 @@ In the reducer class, each tweet category is summed for the final output.<br>
 
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/19.png)
 
-<h4>**Use Case 1:** Twitter data sentimental analysis using Cassandra</h4>
+<h4><b>Use Case 2:</b> Twitter data sentimental analysis using Cassandra</h4>
 Useful analysis on tweets are performed using complex queries and user defined functions(UDFs).<br>
 <h4>Create Table:</h4>
 Twitter_data table is created with 6 columns- date, user, is_retweet, is_quote, text, quoted_text. Primary key is  a composite key with columns (date,user).
