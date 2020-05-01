@@ -6,8 +6,8 @@
 Data analysis on tweets pertaining to COVID19. The entire world is shutdown due to the virus and we wanted to know the public opinion on this situation. So, we collected their opinion through tweets. Collected real-time tweets talking about the corona virus with keywords- COVID19, Corona and performed analysis using big data technologies- Map Reduce, Hive, Cassandra and Map Reduce sentimental analysis.
 
 ### Background:
-Analyzed twitter data- json structure to extract useful attributes
-https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json
+Analyzed twitter data- json structure to extract useful attributes <br>
+https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json <br>
 Twitter data preprocessing to remove characters like spaces, new lines and commas that might cause issues during csv encoding.
 
 ### Dataset:
@@ -26,7 +26,7 @@ quoted_text – text<br>
 Analyzed the sensitivity of tweets. Divided tweets into 3 categories- positive, negative, and neutral and displayed count for each category. 
 
 <h4>Data: Loaded input file to hdfs and displayed</h4>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/3.png) 
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/3.png)
 <h4>Code:</h4>
 Created class- SpecialSymbolRemover for data preprocessing to remove urls in the tweets as they do not contribute to sensitivity of tweets. <br>
 
@@ -136,8 +136,8 @@ Analyzing country-wise tweets using Spark SQL
 
 
 <h4>References:</h4>
-1.	https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json <br>
-2.	https://cassandra.apache.org/doc/latest/cql/dml.html <br>
-3.	https://stackoverflow.com/questions/17342176/max-distinct-and-group-by-in-cassandra <br>
-4.	https://docs.datastax.com/en/cql-oss/3.3/cql/cql_reference/cqlCreateAggregate.html <br>
+1. [https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json](https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json) <br>
+2. [https://cassandra.apache.org/doc/latest/cql/dml.html](https://cassandra.apache.org/doc/latest/cql/dml.html) <br>
+3. https://stackoverflow.com/questions/17342176/max-distinct-and-group-by-in-cassandra <br>
+4. https://docs.datastax.com/en/cql-oss/3.3/cql/cql_reference/cqlCreateAggregate.html <br>
 
