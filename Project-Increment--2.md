@@ -136,8 +136,8 @@ Analyzing country-wise tweets using Spark SQL
 
 
 <h4>References:</h4>
-1. [https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json](https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json) <br>
-2. [https://cassandra.apache.org/doc/latest/cql/dml.html](https://cassandra.apache.org/doc/latest/cql/dml.html) <br>
+1. https://developer.twitter.com/en/docs/tweets/data-dictionary/overview/intro-to-tweet-json<br>
+2. https://cassandra.apache.org/doc/latest/cql/dml.html <br>
 3. https://stackoverflow.com/questions/17342176/max-distinct-and-group-by-in-cassandra <br>
 4. https://docs.datastax.com/en/cql-oss/3.3/cql/cql_reference/cqlCreateAggregate.html <br>
 
