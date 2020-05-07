@@ -31,7 +31,7 @@
 
 2.what are the most common destinations in the dataset from location to location. <br>
 
-3. what is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from. <br> 
+3.what is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from. <br> 
 
 4.Save graphs generated to a file.
 
