@@ -18,13 +18,15 @@
 
 2.Apply BFS algorithm <br>
 
-**Output:**
+**Code:**
 
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Module2/ICP6/Screenshots/1.PNG)
 
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Module2/ICP6/Screenshots/2.PNG)
 
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Module2/ICP6/Screenshots/3.PNG)
+<br>
+**Output:**
 
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Module2/ICP6/Screenshots/4.PNG)
 
