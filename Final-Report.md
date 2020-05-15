@@ -166,8 +166,8 @@ Useful analysis on tweets are performed using complex queries and user defined f
 <h4>Create Table:</h4>
 Twitter_data table is created with 6 columns- date, user, is_retweet, is_quote, text, quoted_text. Primary key is  a composite key with columns (date,user).
  
-
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/20.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/20.png)
+[[20.png]]
 
 <h4>Load Twitter data:</h4>
 COVID19 csv file is loaded into twitter_data table with more than 2 lakh records.
@@ -205,24 +205,27 @@ Cassandra directly does not support LIKE operator. To display user tweets whose 
 <h4><b>Use Case 5:</b> Twitter data sentimental analysis using Spark SQL</h4>
 <h4>Load json data into SparkContext</h4>
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/20.png)
+![](/Project/20.png)
 
 <h4>Analysis 1: Display the count of the tweets that are retweeted</h4>
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/21.png)
+![](/Project/21.png)
 
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/22.png)
 
+
 <h4>Analysis 2: Display the top 5 users with highest number of tweets along with count</h4>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/23.png)
+![](/Project/20.png)
 
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/24.png)
 
 <h4>Analysis 3: Display the top 5 users with highest number of quoted tweets along with count</h4>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/25.png)
+![](/Project/25.png)
 
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/26.png)
 
 <h4>Analysis 4: Display the number of tweets taking about 'United States'</h4>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/27.png)
+![](/Project/27.png)
 
 ![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/28.png)
 
