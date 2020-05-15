@@ -14,11 +14,11 @@
 <br>
 <br>
 <br>
-**<div align="right">**
-**<p>Vidyullatha Lakshmi Kaza- 8 </p>**
-**<p>Aparna Manda- 11</p>**
-**<p>Lohitha Yenugu- 19</p>**
-**</div>**
+<div align="right">
+<p><b>Vidyullatha Lakshmi Kaza- 8 </b></p>
+<p><b>Aparna Manda- 11</b></p>
+<p><b>Lohitha Yenugu- 19</b></p>
+</div>
 <br>
 <br>
 
