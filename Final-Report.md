@@ -14,17 +14,13 @@
 <br>
 <br>
 <br>
+**<div align="right">**
+**<p>Vidyullatha Lakshmi Kaza- 8 </p>**
+**<p>Aparna Manda- 11</p>**
+**<p>Lohitha Yenugu- 19</p>**
+**</div>**
 <br>
 <br>
-<br>
-<br>
-<br>
-<br>
-<div align="right">
-<p>Vidyullatha Lakshmi Kaza- 8 </p>
-<p>Aparna Manda- 11</p>
-<p>Lohitha Yenugu- 19</p>
-</div>
 
 ### Introduction:
 Data analysis of tweets pertaining to COVID19. The entire world is shut down due to the virus and we wanted to know the public opinion on this situation. So, we collected their opinion through tweets. Collected real-time tweets talking about the coronavirus with keywords- COVID19, Corona, and performed analysis using big data technologies- Map Reduce, Hive, Cassandra, and Map Reduce sentimental analysis.
@@ -208,27 +204,27 @@ Cassandra directly does not support LIKE operator. To display user tweets whose 
 
 <h4><b>Use Case 5:</b> Twitter data sentimental analysis using Spark SQL</h4>
 <h4>Load json data into SparkContext</h4>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/20.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/20.png)
 
 <h4>Analysis 1: Display the count of the tweets that are retweeted</h4>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/21.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/21.png)
 
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/22.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/22.png)
 
 <h4>Analysis 2: Display the top 5 users with highest number of tweets along with count</h4>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/23.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/23.png)
 
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/24.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/24.png)
 
 <h4>Analysis 3: Display the top 5 users with highest number of quoted tweets along with count</h4>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/25.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/25.png)
 
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/26.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/26.png)
 
 <h4>Analysis 4: Display the number of tweets taking about 'United States'</h4>
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/27.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/27.png)
 
-![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/SS/28.png)
+![](https://github.com/Lohithayenugu/BigDataProgramming/blob/master/Project/28.png)
 
 ### Work Completed (100%):
 • Collected Data <br>
